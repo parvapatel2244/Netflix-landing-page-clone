@@ -137,7 +137,7 @@ nav button {
 .btn {
     font-size: 17px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    padding: 2px 55px 6px 10px;
+    padding: 2px 35px 5px 15px;
     font-weight: 500;
     color: white;
     border: 1px solid rgba(156, 149, 149, 0.58);
@@ -151,7 +151,7 @@ nav button {
     font-size: 14px;
     background-color: red;
     color: white;
-    padding: 5px 13px 8px 12px;
+    padding: 6px 11px 8px 12px;
     border: none;
 }
 
@@ -245,10 +245,6 @@ nav button {
 .movie-slider img {
     border-radius: 4px;
     transition: transform 0.2s ease-in-out;
-}
-
-img:hover {
-    transform: scale(1.05);
 }
 
 .movie-card {
@@ -478,4 +474,52 @@ footer {
     color: #a6a6a6;
     font-size: 13px;
     max-width: 600px;
+}
+
+
+@media (max-width: 992px) {}
+
+
+@media (max-width: 600px) {}
+
+@media (max-width: 600px) {
+
+
+    .content> :nth-child(1) {
+        font-size: 35px;
+    }
+
+    .content> :nth-child(2) {
+        font-size: 24px;
+    }
+
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .main input,
+    .bottom-email-form input {
+        width: 80vw;
+        margin-bottom: 10px;
+    }
+
+
+    .reasons-flex {
+        flex-direction: column;
+    }
+
+    /* 4. Fix the Footer Grid */
+    .footer {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    nav,
+    .reasons,
+    .faq,
+    .bottom-email-form,
+    footer {
+        max-width: 95vw;
+    }
 }
